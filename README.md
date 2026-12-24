@@ -31,3 +31,8 @@
 
 - Holidays and later changes: https://mopa.gov.bd/pages/public-holiday?archived=true
 - National days: https://cabinet.gov.bd/pages/notification-circulars
+
+## Privacy policy
+
+`privacy.html` is the app's privacy policy, linked from the app and the Play Store listing at
+`https://noobcrusher.github.io/bangla-calendar-data/privacy.html`. Do not move or rename it.
